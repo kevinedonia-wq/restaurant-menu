@@ -1,0 +1,30 @@
+body{
+    
+    color: #333;
+    max-width: 600px;
+    margin: 0auto;
+    padding: 20px;
+}
+
+h1{
+    text-align: centrer;
+    color: #a23b2a;
+}
+h2{
+    border-bottom: 2px solid #a23b2a;
+
+}
+u1{
+    list-style: none;
+    padding: 0;
+
+}
+li{
+    display:flex;
+    justify-content: space-between;
+    padding: 8px 0;
+
+}
+span{
+    font-weight:bold;    
+}
